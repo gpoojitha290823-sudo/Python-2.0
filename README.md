@@ -8,7 +8,7 @@ This repository contains my Python practice, notes, examples, and mini-projects 
 ## 📚 Learning Roadmap
 
 ### 1. Data Structures
-- [ ] 01. Lists
+- [✅] 01. Lists
 - [ ] 02. List Methods & Operations
 - [ ] 03. Tuples
 - [ ] 04. Sets
