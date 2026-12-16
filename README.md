@@ -12,8 +12,8 @@ This repository contains my Python practice, notes, examples, and mini-projects 
 - [x] 02. List Methods & Operations
 - [x] 03. Tuples
 - [x] 04. Sets
-- [ ] 05. Dictionaries
-- [ ] 06. Nested Data Structures
+- [x] 05. Dictionaries
+- [x] 06. Nested Data Structures
 
 ### 2. Working with Collections
 - [ ] 07. Loops with Collections
